@@ -1,0 +1,13 @@
+TITLE: The Pultec low-end trick (+ cheat sheet for Logic & Ableton)
+
+Today's free post is about a 1950s EQ quirk: on a Pultec EQP-1A, boosting and cutting the same low frequency doesn't cancel out. Boost and Atten are two different shelves, the cut lands a bit higher and wider, and you get weight underneath with a gentle dip above it.
+
+The 7 slides are attached here too.
+
+PATRON EXTRA 🔒 — "The low-end trick, cheat sheet" (1-page PDF):
+→ Starting points for kick, bass, 808s and mix bus (frequency + Boost/Atten amounts)
+→ Logic step by step: Vintage Tube EQ, output model, Natural vs Linear phase
+→ Ableton recipe with EQ Eight only (two bands that recreate the curve) + optional Saturator
+→ Where to put it in the chain, the checks to do, and the plugins worth trying (paid + free)
+
+Starting points, not rules: download it, try it on your next kick and tell me what you hear.
