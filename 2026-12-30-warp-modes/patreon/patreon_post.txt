@@ -1,0 +1,9 @@
+TITLE: One stretch, six different sounds: warp & Flex modes, decoded
+
+Changing tempo while keeping pitch means the algorithm has to remove or rebuild audio that was never recorded, and every mode does it differently. The free carousel covers which Ableton warp mode / Logic Flex mode fits drums, mono lines, pads, full mixes and varispeed.
+
+Patron extra 🔒: the 1-page "stretch cheat sheet" (PDF attached). Material by material, the Ableton and Logic mode side by side with the parameters to touch first (Preserve, Transient Loop Mode, Grain Size, Flux, Formants, Envelope, Fill Gaps, Loop Offset, Percussive, Complex, Tempophone Crossfade), plus a 4-step workflow: set the default, audition level-matched in the mix, commit (Consolidate / Freeze + Flatten / Bounce in Place), and when to switch to Re-Pitch / Speed instead.
+
+Starting points, not rules: adjust by ear. Tell me in the comments which mode surprised you most.
+
+Attachments: slides 01-08 + warp-flex-cheat-sheet.pdf
